@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+My Clippings.txt
+Notes.txt
+Clippings.txt
